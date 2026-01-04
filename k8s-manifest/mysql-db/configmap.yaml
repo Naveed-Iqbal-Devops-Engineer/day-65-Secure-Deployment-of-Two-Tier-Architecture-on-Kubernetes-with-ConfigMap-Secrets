@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+  namespace: mysql-app
+data:
+  MYSQL_DATABASE: flaskdb
+  MYSQL_HOST: mysql-service.mysql-app.svc.cluster.local
